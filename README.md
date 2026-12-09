@@ -42,7 +42,7 @@ Antes de começar, certifique-se de ter instalado em sua máquina:
 1. No topo da página do GitHub, clique no botão verde "< > Code" Na aba HTTPS, copie o link https://github.com/JoaoPedroPaschoalini/Pokedex_v1
 2. Clonar o repositório
 Abra o terminal e execute:
-git clone https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git
+```bash git clone https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git
 
 3. Abra o Android Studio e na tela inicial (Welcome to Android Studio), clique em Open (ou no menu superior: File > Open),
    Navegue até a pasta onde você clonou o repositório e selecione a pasta do projeto,
