@@ -27,7 +27,18 @@ data class PokemonDetailDto(
     @SerialName("name") val name: String,
     @SerialName("height") val height: Int,
     @SerialName("weight") val weight: Int,
-    @SerialName("types") val types: List<PokemonTypeSlotDto>
+    @SerialName("types") val types: List<PokemonTypeSlotDto>,
+    @SerialName("moves") val moves: List<PokemonMoveSlotDto> = emptyList()
+)
+
+@Serializable
+data class PokemonMoveSlotDto(
+    @SerialName("move") val move: PokemonMoveDto
+)
+
+@Serializable
+data class PokemonMoveDto(
+    @SerialName("name") val name: String
 )
 
 @Serializable

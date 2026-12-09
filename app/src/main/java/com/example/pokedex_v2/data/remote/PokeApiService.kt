@@ -18,7 +18,4 @@ interface PokeApiService {
     suspend fun getPokemonDetail(
         @Path("id") id: Int
     ): PokemonDetailDto
-
-
-
 }

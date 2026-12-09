@@ -51,6 +51,13 @@ class PokemonRepository(
                 name = detail.name.replaceFirstChar { it.uppercase() },
                 imageUrl = imageUrl,
                 types = detail.types.map { it.type.name.replaceFirstChar { c -> c.uppercase() } },
+                moves = detail.moves
+                    .take(10)
+                    .map { slot ->
+                        slot.move.name
+                            .replace("-", " ")
+                            .replaceFirstChar { c -> c.uppercase() }
+                    },
                 height = detail.height / 10.0, // API retorna em decímetros -> metros
                 weight = detail.weight / 10.0, // API retorna em hectogramas -> kg
                 isFavorite = saved?.isFavorite ?: false,

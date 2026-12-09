@@ -96,6 +96,7 @@ fun DetailScreen(
                     message = state.message,
                     onRetry = { viewModel.loadDetail() }
                 )
+
                 is DetailUiState.Success -> {
                     val pokemon = state.pokemon
                     Column(
@@ -163,8 +164,34 @@ fun DetailScreen(
                             }
                         }
 
-                        Spacer(modifier = Modifier.height(20.dp))
 
+
+                        if (pokemon.moves.isNotEmpty()) {
+                            Spacer(modifier = Modifier.height(20.dp))
+                            Card(modifier = Modifier.fillMaxWidth()) {
+                                Column(modifier = Modifier.padding(16.dp)) {
+                                    Text(
+                                        text = "Principais Ataques",
+                                        style = MaterialTheme.typography.titleMedium,
+                                        fontWeight = FontWeight.Bold
+                                    )
+                                    Spacer(modifier = Modifier.height(8.dp))
+                                    LazyRow(
+                                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                        modifier = Modifier.fillMaxWidth()
+                                    ) {
+                                        items(pokemon.moves) { moveName ->
+                                            AssistChip(
+                                                onClick = { },
+                                                label = { Text(moveName) }
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        Spacer(modifier = Modifier.height(20.dp))
                         // Card com os dados persistidos localmente pelo treinador
                         Card(modifier = Modifier.fillMaxWidth()) {
                             Column(modifier = Modifier.padding(16.dp)) {
