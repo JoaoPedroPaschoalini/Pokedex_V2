@@ -43,4 +43,9 @@ Antes de começar, certifique-se de ter instalado em sua máquina:
 2. Clonar o repositório
 Abra o terminal e execute:
 ```bash
-git clone https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git
+git clone https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git´´´
+
+3. Abra o Android Studio e na tela inicial (Welcome to Android Studio), clique em Open (ou no menu superior: File > Open),
+   Navegue até a pasta onde você clonou o repositório e selecione a pasta do projeto,
+   certifique-se de selecionar a pasta que possui o build.gradle (ou build.gradle.kts) e clique em OK / Open.
+
