@@ -44,7 +44,6 @@ Antes de começar, certifique-se de ter instalado em sua máquina:
 Abra o terminal e execute:
 ```bash
 git clone [https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git](https://github.com/JoaoPedroPaschoalini/Pokedex_V2.git)
-cd Pokedex_V2
 
 3. Abra o Android Studio e na tela inicial (Welcome to Android Studio), clique em Open (ou no menu superior: File > Open),
    Navegue até a pasta onde você clonou o repositório e selecione a pasta do projeto,
